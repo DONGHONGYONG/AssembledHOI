@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f1">
+  <title>AssembledHOI · 三维生成可视化验证平台</title>
+  <meta name="sample-ply-download-base" content="https://github.com/DONGHONGYONG/AssembledHOI/releases/download/visualization-platform-assets-v1/">
+  <link rel="stylesheet" href="./shared/site.css">
+  <script type="module" src="./shared/site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至内容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#overview" aria-label="AssembledHOI 首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <strong>AssembledHOI</strong>
+      </a>
+      <nav aria-label="平台导航">
+        <a href="#overview">首页</a>
+        <a href="#online">在线生成</a>
+        <a href="#samples">样例展示</a>
+        <a href="#comparison">对比验证</a>
+      </nav>
+      <a class="report-link" href="./基于2D先验的零样本人物交互生成算法.pdf#page=8" target="_blank" rel="noopener">中期报告 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <div id="overview" class="view">
+      <section class="wrap hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span>零样本三维生成研究</p>
+          <h1>三维人–物交互<br>可视化验证平台</h1>
+          <p class="hero-description">以二维先验驱动三维人–物交互生成。<br class="desktop-break">从文本生成场景，观察多视角渲染，并验证自适应分数蒸馏策略。</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#samples">浏览生成样例 <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#online">在线生成 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <figure class="hero-scene">
+          <div class="hero-grid" aria-hidden="true"></div>
+          <div class="hero-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+          <video id="hero-video" muted playsinline loop preload="none" poster="./sample_display_video/posters/hero-horse.webp" aria-label="人物骑马的三维环绕渲染"></video>
+          <div class="scene-top"><span><i></i> ASSEMBLEDHOI</span><span>3D GAUSSIAN SPLATTING</span></div>
+          <div class="scene-middle" aria-hidden="true"><span>+</span><span>+</span></div>
+          <figcaption class="scene-bottom">
+            <div><strong>骑马</strong><span lang="en">A person riding a horse</span></div>
+            <button class="scene-play" id="hero-play" type="button" aria-label="播放骑马样例" title="播放样例">▶</button>
+          </figcaption>
+        </figure>
+      </section>
+      <section class="module-section" aria-labelledby="modules-heading">
+        <div class="wrap">
+          <div class="section-bar">
+            <div><h2 id="modules-heading">研究模块</h2></div>
+            <a href="./基于2D先验的零样本人物交互生成算法.pdf#page=8" target="_blank" rel="noopener">平台设计 · 报告 §3.3 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="module-grid">
+            <a class="module-card" href="#online">
+              <div class="card-top"><span class="module-icon terminal-icon" aria-hidden="true">›_</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <h3>在线生成</h3>
+              <p>提交文本提示，查看 AssembledHOI 的迭代预览、场景资产和评估指标。</p>
+            </a>
+            <a class="module-card" href="#samples">
+              <div class="card-top"><span class="module-icon film-icon" aria-hidden="true">▷</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <h3>样例展示</h3>
+              <p>按交互类别浏览预渲染环绕视频，查看和下载可用的三维资产。</p>
+            </a>
+            <a class="module-card" href="#comparison">
+              <div class="card-top"><span class="module-icon compare-icon" aria-hidden="true">◫</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <h3>对比验证</h3>
+              <p>并排观察 SDS 与 VPA-SDS，在两种生成框架中查阅定性结果与定量指标。</p>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section class="wrap view workspace" id="online" aria-labelledby="online-title" hidden>
+      <header class="page-intro">
+        <a class="breadcrumb" href="#overview">首页</a>
+        <h1 id="online-title">在线生成</h1>
+        <p>选择预设文本，观察 AssembledHOI 优化三维人–物交互场景的过程。</p>
+      </header>
+      <div id="online-content"></div>
+    </section>
+    <section class="wrap view workspace" id="samples" aria-labelledby="samples-title" hidden>
+      <header class="page-intro">
+        <a class="breadcrumb" href="#overview">首页</a>
+        <h1 id="samples-title">样例展示</h1>
+        <p>从不同视角观察 AssembledHOI 生成的场景外观与空间交互关系。</p>
+      </header>
+      <div id="samples-content"></div>
+    </section>
+    <section class="wrap view workspace" id="comparison" aria-labelledby="comparison-title" hidden>
+      <header class="page-intro">
+        <a class="breadcrumb" href="#overview">首页</a>
+        <h1 id="comparison-title">对比验证</h1>
+        <p>查看标准 SDS 与视图感知自适应 VPA-SDS 的定性结果及量化指标。</p>
+      </header>
+      <div id="comparison-content"></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap"><strong>AssembledHOI</strong><span>基于 2D 先验的零样本人物交互生成算法</span><a href="./基于2D先验的零样本人物交互生成算法.pdf#page=8" target="_blank" rel="noopener">查看中期报告 ↗</a></div>
+  </footer>
+  <noscript><p class="wrap">请启用 JavaScript 以浏览实验样例和提交生成任务。</p></noscript>
+</body>
+</html>
