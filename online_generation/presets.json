@@ -1,0 +1,243 @@
+{
+  "playing_a_guitar1": {
+    "pose": "playing_a_guitar.npz",
+    "conditioning": {
+      "o": "a guitar",
+      "i": "a man playing the guitar in a white hoodie and light gray cargo pants, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.2,
+      "use_npy": true
+    }
+  },
+  "playing_a_guitar2": {
+    "pose": "playing_a_guitar.npz",
+    "conditioning": {
+      "o": "a guitar",
+      "i": "a man playing the guitar wearing a red baseball cap, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.2,
+      "use_npy": true
+    }
+  },
+  "playing_the_trumpet": {
+    "pose": "playing_the_trumpet.npz",
+    "conditioning": {
+      "o": "a trumpet",
+      "i": "a man playing the trumpet in a green hoodie and orange cargo pants, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.3,
+      "use_npy": true
+    }
+  },
+  "drinking_coffee": {
+    "pose": "drinking_coffee.npz",
+    "conditioning": {
+      "o": "a cup of coffee",
+      "i": "the Hulk drinking a cup of coffee, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.0,
+      "use_npy": true
+    }
+  },
+  "holding_a_cup_of_coffee1": {
+    "pose": "holding_a_cup_of_coffee_1_1dot5x.obj",
+    "conditioning": {
+      "o": "a cup of coffee",
+      "i": "the Hulk is holding a cup of coffee, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.0,
+      "use_npy": false
+    }
+  },
+  "holding_a_cup_of_coffee2": {
+    "pose": "holding_a_cup_of_coffee_2_1x.obj",
+    "conditioning": {
+      "o": "a cup of coffee",
+      "i": "the Hulk is holding a cup of coffee, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.0,
+      "use_npy": false
+    }
+  },
+  "holding_a_shield1": {
+    "pose": "holding_a_shield_1x.obj",
+    "conditioning": {
+      "o": "a Captain America shield",
+      "i": "Captain America carring his shield, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.0,
+      "use_npy": false
+    }
+  },
+  "holding_a_shield2": {
+    "pose": "holding_a_shield_2_1x.obj",
+    "conditioning": {
+      "o": "a Captain America shield",
+      "i": "Captain America carring his shield, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.0,
+      "use_npy": false
+    }
+  },
+  "sitting_on_a_slipper_chair": {
+    "pose": "sitting_on_a_slipper_chair.npz",
+    "conditioning": {
+      "o": "a bar chair",
+      "i": "a teacher sitting on a slipper chair, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.2,
+      "use_npy": true
+    }
+  },
+  "sitting_on_a_swivel_chair": {
+    "pose": "sitting_on_a_swivel_chair.npz",
+    "conditioning": {
+      "o": "a swivel chair",
+      "i": "a boss wearing a suit sitting on a swivel chair, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.2,
+      "use_npy": true
+    }
+  },
+  "sitting_on_a_bench": {
+    "pose": "sitting_on_a_bench.npz",
+    "conditioning": {
+      "o": "a bench",
+      "i": "Batman sitting on a brown wooden bench, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.0,
+      "use_npy": true
+    }
+  },
+  "sitting_on_a_sofa": {
+    "pose": "sitting_on_a_sofa.npz",
+    "conditioning": {
+      "o": "a brown leather sofa",
+      "i": "Iron man sitting on a brown leather sofa, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.0,
+      "use_npy": true
+    }
+  },
+  "sitting_on_a_bar_chair": {
+    "pose": "sitting_on_a_bar_chair.npz",
+    "conditioning": {
+      "o": "a basketball",
+      "i": "a man in a beret and a striped Breton shirt sitting on a bar chair, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.5,
+      "use_npy": true
+    }
+  },
+  "sitting_on_a_ball": {
+    "pose": "sitting_on_a_ball.npz",
+    "conditioning": {
+      "o": "a ball",
+      "i": "a man in a blue athletic T-shirt, dark pants and black sneakers sitting on a silver ball with reflective surface, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.2,
+      "use_npy": true
+    }
+  },
+  "riding_a_motorcycle": {
+    "pose": "riding_a_motorcycle.npz",
+    "conditioning": {
+      "o": "a stylish  motorcycle",
+      "i": "a man wearing a plaid shirt and jeans riding a motorcycle, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.0,
+      "use_npy": true
+    }
+  },
+  "riding_a_horse": {
+    "pose": "riding_a_horse.obj",
+    "conditioning": {
+      "o": "a brown horse with a black mane",
+      "i": "a man in a plaid shirt and jeans riding a brown horse with a black mane, 8k, ultra-detailed",
+      "face": "-y",
+      "change_scale": 1.0,
+      "use_npy": false
+    }
+  },
+  "playing_basketball": {
+    "pose": "playing_basketball.npz",
+    "conditioning": {
+      "o": "a basketball",
+      "i": "a man in a vest, shorts and sneakers playing basketball, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.2,
+      "use_npy": true
+    }
+  },
+  "jumping_a_skateboard": {
+    "pose": "jumping_a_skateboard.obj",
+    "conditioning": {
+      "o": "a skateboard with wheels",
+      "i": "the spider-man standing on a skateboard, 8k, ultra-detailed",
+      "face": "-y",
+      "change_scale": 0.5,
+      "change_strategy_to_obj": true,
+      "use_npy": false
+    }
+  },
+  "carrying_a_backpack": {
+    "pose": "carrying_a_backpack.obj",
+    "conditioning": {
+      "o": "a backpack with black straps",
+      "i": "a man in a hoodie, camouflage jacket, joggers, and trainers carrying a backpack, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.3,
+      "use_npy": false
+    }
+  },
+  "opening_a_wardrobe": {
+    "pose": "opening_a_wardrobe.npz",
+    "conditioning": {
+      "o": "a bar chair",
+      "i": "a man in a blue athletic T-shirt, dark pants and black sneakers opening a wardrobe, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.2,
+      "use_npy": true
+    }
+  },
+  "wave": {
+    "pose": "wave.npz",
+    "conditioning": {
+      "o": "a ball",
+      "i": "the spider-man and Captain America are waving, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.2,
+      "use_npy": true
+    }
+  },
+  "shaking_hand": {
+    "pose": "shaking_hand.npz",
+    "conditioning": {
+      "o": "a ball",
+      "i": "Batman and Iron man are shaking hands, 8k, ultra-detailed",
+      "face": "+x",
+      "change_strategy_to_obj": true,
+      "npy_scale": 1.2,
+      "use_npy": true
+    }
+  }
+}

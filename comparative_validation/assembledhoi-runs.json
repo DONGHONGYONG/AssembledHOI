@@ -1,0 +1,142 @@
+{
+  "carrying_a_backpack": {
+    "prompt": "a man in a hoodie, camouflage jacket, joggers, and trainers carrying a backpack, 8k, ultra-detailed",
+    "runs": [
+      "carrying_a_backpack@20260915-020832",
+      "carrying_a_backpack@20260915-011205"
+    ],
+    "metrics": {
+      "clip_score": [
+        0.3416,
+        0.344
+      ],
+      "views": 120
+    }
+  },
+  "holding_a_cup_of_coffee2": {
+    "prompt": "the Hulk is holding a cup of coffee, 8k, ultra-detailed",
+    "runs": [
+      "holding_a_cup_of_coffee2@20260916-223238",
+      "holding_a_cup_of_coffee2@20260916-223128"
+    ],
+    "metrics": {
+      "clip_score": [
+        0.3289,
+        0.3426
+      ],
+      "views": 120
+    }
+  },
+  "holding_a_cup_of_coffee": {
+    "prompt": "the Hulk is holding a cup of coffee, 8k, ultra-detailed",
+    "runs": [
+      "holding_a_cup_of_coffee@20260916-215636",
+      "holding_a_cup_of_coffee@20260916-215611"
+    ],
+    "metrics": {
+      "clip_score": [
+        0.3509,
+        0.3452
+      ],
+      "views": 120
+    }
+  },
+  "holding_a_shield": {
+    "prompt": "Captain America carring his shield, 8k, ultra-detailed",
+    "runs": [
+      "holding_a_shield@20260915-204056",
+      "holding_a_shield@20260915-203956"
+    ],
+    "metrics": {
+      "clip_score": [
+        0.3038,
+        0.3062
+      ],
+      "views": 120
+    }
+  },
+  "playing_a_guitar2": {
+    "prompt": "a man playing the guitar in a white hoodie and light gray cargo pants, 8k, ultra-detailed",
+    "runs": [
+      "playing_a_guitar2@20260916-233812",
+      "playing_a_guitar2@20260916-233729"
+    ],
+    "metrics": {
+      "clip_score": [
+        0.3107,
+        0.3168
+      ],
+      "views": 120
+    }
+  },
+  "playing_a_guitar": {
+    "prompt": "a man playing the guitar wearing a red baseball cap, 8k, ultra-detailed",
+    "runs": [
+      "playing_a_guitar@20260916-230441",
+      "playing_a_guitar@20260916-230355"
+    ],
+    "metrics": {
+      "clip_score": [
+        0.3418,
+        0.3466
+      ],
+      "views": 120
+    }
+  },
+  "playing_the_trumpet": {
+    "prompt": "a man playing the trumpet in a green hoodie and orange cargo pants, 8k, ultra-detailed",
+    "runs": [
+      "playing_the_trumpet@20260915-212314",
+      "playing_the_trumpet@20260915-212248"
+    ],
+    "metrics": {
+      "clip_score": [
+        0.3831,
+        0.3805
+      ],
+      "views": 120
+    }
+  },
+  "riding_a_horse": {
+    "prompt": "a man in a plaid shirt and jeans riding a brown horse with a black mane, 8k, ultra-detailed",
+    "runs": [
+      "riding_a_horse@20260920-221826",
+      "riding_a_horse@20260920-221746"
+    ],
+    "metrics": {
+      "clip_score": [
+        0.3752,
+        0.3802
+      ],
+      "views": 120
+    }
+  },
+  "sitting_on_a_bench": {
+    "prompt": "Batman sitting on a brown wooden bench, 8k, ultra-detailed",
+    "runs": [
+      "sitting_on_a_bench@20260920-213052",
+      "sitting_on_a_bench@20260920-212954"
+    ],
+    "metrics": {
+      "clip_score": [
+        0.3337,
+        0.3504
+      ],
+      "views": 120
+    }
+  },
+  "sitting_on_a_sofa": {
+    "prompt": "Iron man sitting on a brown leather sofa, 8k, ultra-detailed",
+    "runs": [
+      "sitting_on_a_sofa@20260915-215745",
+      "sitting_on_a_sofa@20260915-215534"
+    ],
+    "metrics": {
+      "clip_score": [
+        0.3694,
+        0.3744
+      ],
+      "views": 120
+    }
+  }
+}
